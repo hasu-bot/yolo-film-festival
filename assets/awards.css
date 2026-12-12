@@ -1,5 +1,5 @@
 /* Awards (results) page. Reuses the program page tokens; no raw values. */
-.awards-page .awards-hero .program-hero-meta { max-width: 36em; }
+.awards-page .awards-hero .program-hero-meta { max-width: 36em; text-align: left; }
 .awards-page .awards-hero .program-intro { font-size: var(--program-text-size); }
 
 .awards-page .awards-highlight { padding: var(--program-section-space) var(--program-gutter) var(--program-space-xl); }
