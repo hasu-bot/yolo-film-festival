@@ -1,0 +1,47 @@
+/* Awards (results) page. Reuses the program page tokens; no raw values. */
+.awards-page .awards-hero .program-hero-meta { max-width: 36em; }
+.awards-page .awards-hero .program-intro { font-size: var(--program-text-size); }
+
+.awards-page .awards-highlight { padding: var(--program-section-space) var(--program-gutter) var(--program-space-xl); }
+.awards-highlight-grid { display: grid; grid-template-columns: 1.35fr 1fr; gap: var(--program-row-space); align-items: start; }
+.award-feature { display: flex; flex-direction: column; gap: var(--program-space-md); }
+.award-feature-visual { display: block; background: var(--program-photo-bg); }
+.award-feature-visual img { display: block; width: 100%; height: auto; }
+.award-feature-visual--poster { display: flex; justify-content: center; }
+.award-feature-visual--poster img { width: auto; max-width: 100%; max-height: 420px; }
+.award-feature--grand .award-feature-visual { outline: 1px solid var(--gold); outline-offset: var(--program-space-xs); }
+.award-feature-label { display: flex; flex-direction: column; gap: var(--program-space-xs); font-family: var(--serif); font-size: var(--program-text-size); color: var(--red-dark); line-height: 1.6; }
+.award-feature-label span { font-family: var(--label); font-size: var(--program-label-size); letter-spacing: .18em; color: var(--gold); }
+.award-feature h3 { font-family: var(--serif); font-size: var(--program-film-size); font-weight: 600; line-height: 1.5; margin-top: var(--program-space-xs); overflow-wrap: anywhere; }
+.award-feature--grand h3 { font-size: var(--program-section-size); }
+.award-feature h3 a:hover, .awards-row dd a:hover { color: var(--red-dark); }
+.award-feature-byline { font-size: var(--program-small-size); color: var(--ink-mid); margin-top: var(--program-space-xs); line-height: var(--program-leading); }
+.award-feature-also { font-size: var(--program-small-size); color: var(--ink-light); line-height: var(--program-leading); border-top: 1px solid var(--border); padding-top: var(--program-space-sm); margin-top: var(--program-space-sm); }
+
+.awards-page .awards-list-section { padding: var(--program-space-xl) var(--program-gutter) var(--program-section-space); }
+.awards-list { margin: var(--program-space-md) 0 0; border-top: 1px solid var(--ink); }
+.awards-row { display: grid; grid-template-columns: 11em minmax(0,1fr); column-gap: var(--program-space-lg); padding-block: var(--program-space-md); border-bottom: 1px solid var(--border); align-items: baseline; }
+.awards-row dt { grid-column: 1; grid-row: 1 / span 3; font-family: var(--serif); font-size: var(--program-text-size); font-weight: 600; color: var(--red-dark); letter-spacing: .08em; }
+.awards-row dd { grid-column: 2; margin: 0; display: flex; flex-wrap: wrap; align-items: baseline; gap: var(--program-space-xs) var(--program-space-md); line-height: 1.7; }
+.awards-row dd + dd { margin-top: var(--program-space-xs); }
+.awards-row dd a { font-family: var(--serif); font-size: var(--program-index-title-size); font-weight: 600; }
+.awards-row dd span { font-size: var(--program-small-size); color: var(--ink-light); }
+.awards-row--grand dt { color: var(--gold); }
+.awards-row--grand dd a { font-size: var(--program-film-size); }
+.awards-note { font-size: var(--program-small-size); color: var(--ink-light); line-height: var(--program-leading); margin-top: var(--program-space-md); max-width: 65ch; }
+
+.awards-page .awards-thanks { background: var(--ivory-dark); }
+.awards-thanks .program-text-link { margin-right: var(--program-space-lg); }
+
+/* Program page: award line under each film's byline. */
+.film-awards { display: flex; flex-wrap: wrap; gap: var(--program-space-xs); margin-top: var(--program-space-sm); }
+.film-awards a { font-size: var(--program-small-size); line-height: 1.6; color: var(--red-dark); border: 1px solid var(--red-dark); padding: 0 var(--program-space-xs); }
+.film-awards a:hover { background: var(--red-dark); color: var(--program-white); }
+.film-awards .film-awards-grand { color: var(--program-white); background: var(--red-dark); }
+
+@media (max-width: 760px) {
+ .awards-highlight-grid { grid-template-columns: 1fr; }
+ .awards-row { grid-template-columns: 1fr; row-gap: var(--program-space-xs); }
+ .awards-row dt { grid-row: auto; }
+ .awards-row dd { grid-column: 1; }
+}
