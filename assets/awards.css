@@ -23,11 +23,21 @@
 .awards-page .awards-thanks { background: var(--ivory-dark); }
 .awards-thanks .program-text-link { margin-right: var(--program-space-lg); }
 
-/* Report: festival-day photos, shown whole (no cropping). */
+/* Report: festival-day photos in a magazine rhythm, shown whole (no cropping). */
 .awards-page .awards-report { padding: var(--program-section-space) var(--program-gutter); border-top: 1px solid var(--border); }
-.awards-report-grid { list-style: none; margin: var(--program-space-lg) 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--program-space-sm); }
-.awards-report-photo { margin: 0; background: var(--program-photo-bg); }
-.awards-report-photo img { display: block; width: 100%; height: auto; }
+.awards-report-mag { margin-top: var(--program-space-lg); }
+.awards-report-row { display: grid; gap: var(--program-space-md); align-items: start; }
+.awards-report-row + .awards-report-row { margin-top: var(--program-space-xl); }
+.awards-report-row--7-5 { grid-template-columns: 7fr 5fr; }
+.awards-report-row--5-7 { grid-template-columns: 5fr 7fr; }
+.awards-report-row--3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.awards-report-row--end { justify-items: end; }
+.awards-report-fig { margin: 0; min-width: 0; }
+.awards-report-fig img { display: block; width: 100%; height: auto; background: var(--program-photo-bg); }
+.awards-report-fig figcaption { margin-top: var(--program-space-xs); font-family: var(--serif); font-size: var(--program-small-size); color: var(--ink-mid); letter-spacing: .04em; line-height: 1.6; }
+.awards-report-fig figcaption::before { content: ""; display: inline-block; width: 18px; height: 1px; margin-right: var(--program-space-xs); vertical-align: middle; background: var(--accent); }
+.awards-report-fig--low { margin-top: 18%; }
+.awards-report-fig--narrow { width: 58%; }
 
 /* Program page: award line under each film's byline. */
 .film-awards { display: flex; flex-wrap: wrap; gap: var(--program-space-xs); margin-top: var(--program-space-sm); }
@@ -37,5 +47,10 @@
 
 @media (max-width: 760px) {
  .awards-film { grid-template-columns: minmax(0, 1fr); gap: var(--program-space-sm); }
- .awards-report-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--program-space-xs); }
+ .awards-report-row { gap: var(--program-space-sm); }
+ .awards-report-row + .awards-report-row { margin-top: var(--program-space-lg); }
+ .awards-report-row--7-5, .awards-report-row--5-7, .awards-report-row--3 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+ .awards-report-row--3 .awards-report-fig:first-child { grid-column: 1 / -1; }
+ .awards-report-fig--low { margin-top: 0; }
+ .awards-report-fig--narrow { width: 80%; }
 }
