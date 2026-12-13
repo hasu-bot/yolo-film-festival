@@ -23,6 +23,12 @@
 .awards-page .awards-thanks { background: var(--ivory-dark); }
 .awards-thanks .program-text-link { margin-right: var(--program-space-lg); }
 
+/* Report: festival-day photos, shown whole (no cropping). */
+.awards-page .awards-report { padding: var(--program-section-space) var(--program-gutter); border-top: 1px solid var(--border); }
+.awards-report-grid { list-style: none; margin: var(--program-space-lg) 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--program-space-sm); }
+.awards-report-photo { margin: 0; background: var(--program-photo-bg); }
+.awards-report-photo img { display: block; width: 100%; height: auto; }
+
 /* Program page: award line under each film's byline. */
 .film-awards { display: flex; flex-wrap: wrap; gap: var(--program-space-xs); margin-top: var(--program-space-sm); }
 .film-awards a { font-size: var(--program-small-size); line-height: 1.6; color: var(--red-dark); border: 1px solid var(--red-dark); padding: 0 var(--program-space-xs); }
@@ -31,4 +37,5 @@
 
 @media (max-width: 760px) {
  .awards-film { grid-template-columns: minmax(0, 1fr); gap: var(--program-space-sm); }
+ .awards-report-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--program-space-xs); }
 }

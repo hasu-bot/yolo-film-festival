@@ -80,3 +80,7 @@
 @media (max-width:560px){.past__grid{gap:6px}}
 
 .hero h1{font-size:var(--hero-display);line-height:var(--hero-leading)}.desktop-nav a{font-size:var(--nav-size)}.hero{padding-inline:var(--hero-gutter)}@media(max-width:560px){.hero h1{font-size:var(--hero-mobile)}.hero__actions{flex-direction:column}.hero__button{width:100%}}
+/* 第2回の当日写真（写真はトリミングせず、元の比率のまま並べる） */
+.recap{background:var(--paper-2)}.recap .section-head{margin-bottom:26px}.recap__lead{max-width:var(--max);margin:0 auto 34px;color:var(--ink-2)}.recap__grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;max-width:var(--max);margin:0 auto}.recap__grid a{display:block;background:var(--dark-2)}.recap__grid img{display:block;width:100%;height:auto;transition:opacity .4s var(--ease)}.recap__grid a:hover img,.recap__grid a:focus-visible img{opacity:.86}.recap__foot{max-width:var(--max);margin:24px auto 0;text-align:right}.recap__more{font-family:var(--label);font-size:12px;letter-spacing:.18em;color:var(--accent);border-bottom:1px solid currentColor;padding-bottom:3px}
+@media (max-width:900px){.recap__grid{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:560px){.recap__grid{gap:6px}.recap__foot{text-align:left}}
